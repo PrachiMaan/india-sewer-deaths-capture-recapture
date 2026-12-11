@@ -11,7 +11,7 @@ Replication code and anonymised incident dataset accompanying the NERPS 2027 man
 - `metrics.txt`: Stratified 5-fold cross-validation performance on the 280-headline labelled training set (`F1 = 0.85` overall; `0.87` English; `0.81` Hindi).
 - `results.txt`: Two-list Chapman capture-recapture population estimate (`114` incidents, 95% CI `93–158`; `275` estimated deaths, 95% CI `225–382`).
 - `regression.txt`: Exploratory state-level OLS regression output (`n = 20` states, HC3 standard errors).
-- * `double_coding_sample_50.csv`: Stratified random validation sample of 50 classifier-flagged candidate articles (22.6% of all 221 candidates, seeded with `random_state=42`) with blank `coder2_keep`, `coder2_state`, and `coder2_deaths` columns for independent inter-annotator agreement (Cohen's $\kappa$) verification.
+- `double_coding_sample_50.csv`: Stratified random validation sample of 50 classifier-flagged candidate articles (22.6% of all 221 candidates, seeded with `random_state=42`) with blank `coder2_keep`, `coder2_state`, and `coder2_deaths` columns for independent inter-annotator agreement (Cohen's $\kappa$) verification.
 
 ## Reproducibility
 
