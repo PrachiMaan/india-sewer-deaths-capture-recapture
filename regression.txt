@@ -1,0 +1,5 @@
+OLS of log((news+0.5)/(official+0.5)), n=20 states, HC3 standard errors
+intercept: b=1.680 se=1.806 95% CI [-2.113, 5.473]
+hindi_state: b=-0.148 se=1.002 95% CI [-2.252, 1.956]
+urban_share: b=-3.265 se=4.550 95% CI [-12.819, 6.289]
+Exploratory only: small sample, no causal interpretation.

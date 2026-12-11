@@ -1,0 +1,4 @@
+Labelled: 280 (relevant: 60)
+all: precision=0.84 recall=0.87 F1=0.85 (5-fold cross-validation)
+en: precision=0.85 recall=0.89 F1=0.87 (5-fold cross-validation)
+hi: precision=0.81 recall=0.81 F1=0.81 (5-fold cross-validation)
